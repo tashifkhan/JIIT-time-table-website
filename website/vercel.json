@@ -2,6 +2,10 @@
 	"$schema": "https://openapi.vercel.sh/vercel.json",
 	"rewrites": [
 		{
+			"source": "/_va/:match*",
+			"destination": "/_vercel/insights/:match*"
+		},
+		{
 			"source": "/ph/static/(.*)",
 			"destination": "https://eu-assets.i.posthog.com/static/$1"
 		},

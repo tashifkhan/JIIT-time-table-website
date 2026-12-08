@@ -42,7 +42,11 @@ export function Providers({ children }: { children: React.ReactNode }) {
 					<UserContextProvider>
 						<NuqsAdapter>
 							{children}
-							<Analytics />
+							<Analytics
+								scriptSrc="/_va/script.js"
+								viewEndpoint="/_va/view"
+								eventEndpoint="/_va/event"
+							/>
 							<Toaster />
 						</NuqsAdapter>
 					</UserContextProvider>
